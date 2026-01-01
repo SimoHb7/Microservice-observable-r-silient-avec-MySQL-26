@@ -1,5 +1,9 @@
 # TP 26 : Microservice observable & résilient avec MySQL + Actuator + Profiles + Wait Strategy + Resilience4j + Multi-instances
 
+<img width="959" height="457" alt="image" src="https://github.com/user-attachments/assets/4a7452d9-ac16-45f4-aad4-1c18ca56b9c9" />
+<img width="953" height="452" alt="image" src="https://github.com/user-attachments/assets/2757770c-9b04-42ca-a869-910480b9c1fd" />
+
+
 ## Vue d'ensemble
 
 Ce projet démontre la construction de 2 microservices résilients et observables :
